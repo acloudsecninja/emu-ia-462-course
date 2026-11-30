@@ -3,6 +3,7 @@
 Before submitting, confirm all of the following:
 
 - [ ] I selected an open-source GitHub project
+- [ ] I have not used AI to generate this submission
 - [ ] I reviewed the project documentation
 - [ ] I cloned the repository locally
 - [ ] I used Docker to build or run the project
