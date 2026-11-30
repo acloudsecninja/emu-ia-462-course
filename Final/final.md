@@ -35,7 +35,7 @@ You will build **one** capstone GitHub repository — `ia462-final-<your-usernam
 
 ## Rules
 
-- Individual work only. AI-generated work is **prohibited** per syllabus.
+- AI-generated work is Allowed for the Final.
 - Everything must live in a single public GitHub repo: `ia462-final-<your-username>`.
 - Branch protection with required status checks is mandatory (repeats Lab 4 / Midterm behavior).
 - Every third-party GitHub Action, container base image, and application dependency must be pinned.

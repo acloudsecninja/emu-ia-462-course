@@ -32,7 +32,7 @@ You will build, harden, scan, and defend a single Python + Docker application in
 
 ## Rules
 
-- Individual work only. AI-generated work is **prohibited** per syllabus.
+- AI-generated work is Allowed for the Midterm.
 - All artifacts must be committed and pushed to a **single midterm repo** on your GitHub account: `ia462-midterm-<your-username>`
 - The midterm repo must be **public** and use branch protection with required status checks (per Lab 4).
 - Every third-party GitHub Action, container base image, and Python dependency must be pinned (Week 8).
