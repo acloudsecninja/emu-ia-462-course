@@ -1,0 +1,266 @@
+﻿2026-12-02T19:21:29.8650663Z Current runner version: '2.338.2'
+2026-12-02T19:21:29.8677172Z ##[group]Runner Image Provisioner
+2026-12-02T19:21:29.8678340Z Hosted Compute Agent
+2026-12-02T19:21:29.8678930Z Version: 20261111.635
+2026-12-02T19:21:29.8679574Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-02T19:21:29.8680315Z Build Date: 2026-11-11T01:49:01Z
+2026-12-02T19:21:29.8680965Z Worker ID: {77ba4e28-6699-4fc6-a73b-20873c213331}
+2026-12-02T19:21:29.8681705Z Region: eastus2
+2026-12-02T19:21:29.8682276Z Cloud: Azure
+2026-12-02T19:21:29.8682808Z ##[endgroup]
+2026-12-02T19:21:29.8684167Z ##[group]Operating System
+2026-12-02T19:21:29.8684758Z Ubuntu
+2026-12-02T19:21:29.8685241Z 26.04.1
+2026-12-02T19:21:29.8685993Z LTS
+2026-12-02T19:21:29.8686588Z ##[endgroup]
+2026-12-02T19:21:29.8687161Z ##[group]Runner Image
+2026-12-02T19:21:29.8687755Z Image: ubuntu-26.04
+2026-12-02T19:21:29.8688296Z Version: 20261122.9.1
+2026-12-02T19:21:29.8689536Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-02T19:21:29.8690986Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+2026-12-02T19:21:29.8691905Z ##[endgroup]
+2026-12-02T19:21:29.8693368Z ##[group]GITHUB_TOKEN Permissions
+2026-12-02T19:21:29.8695520Z Contents: read
+2026-12-02T19:21:29.8696545Z Metadata: read
+2026-12-02T19:21:29.8697184Z ##[endgroup]
+2026-12-02T19:21:29.8699319Z Secret source: Actions
+2026-12-02T19:21:29.8700247Z Cache mode: write
+2026-12-02T19:21:29.8700912Z Prepare workflow directory
+2026-12-02T19:21:29.9019729Z Prepare all required actions
+2026-12-02T19:21:29.9089906Z Getting action download info
+2026-12-02T19:21:30.5419038Z Download action repository 'actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608' (SHA:8ade135a41bc03ea155e62e844d188df1ea18608)
+2026-12-02T19:21:30.7135380Z Download action repository 'actions/setup-python@0a5c61591373683505ea898e09a3ea4f39ef2b9c' (SHA:0a5c61591373683505ea898e09a3ea4f39ef2b9c)
+2026-12-02T19:21:31.0808092Z Download action repository 'actions/upload-artifact@65462800fd760344b1a7b4382951275a0abb4808' (SHA:65462800fd760344b1a7b4382951275a0abb4808)
+2026-12-02T19:21:31.7039301Z Complete job name: Python Dependency Audit (pip-audit)
+2026-12-02T19:21:31.7853752Z ##[group]Run actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608
+2026-12-02T19:21:31.7854645Z with:
+2026-12-02T19:21:31.7855232Z   repository: kacuna33/ia462-lab4-supply-chain
+2026-12-02T19:21:31.7858556Z   token: ***
+2026-12-02T19:21:31.7859040Z   ssh-strict: true
+2026-12-02T19:21:31.7859811Z   persist-credentials: true
+2026-12-02T19:21:31.7860282Z   clean: true
+2026-12-02T19:21:31.7860789Z   sparse-checkout-cone-mode: true
+2026-12-02T19:21:31.7861285Z   fetch-depth: 1
+2026-12-02T19:21:31.7861799Z   fetch-tags: false
+2026-12-02T19:21:31.7862274Z   show-progress: true
+2026-12-02T19:21:31.7862714Z   lfs: false
+2026-12-02T19:21:31.7863171Z   submodules: false
+2026-12-02T19:21:31.7863629Z   set-safe-directory: true
+2026-12-02T19:21:31.7864361Z ##[endgroup]
+2026-12-02T19:21:32.0688108Z (node:2271) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-02T19:21:32.0690083Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-02T19:21:32.0816391Z Syncing repository: kacuna33/ia462-lab4-supply-chain
+2026-12-02T19:21:32.0819373Z ##[group]Getting Git version info
+2026-12-02T19:21:32.0820673Z Working directory is '/home/runner/work/ia462-lab4-supply-chain/ia462-lab4-supply-chain'
+2026-12-02T19:21:32.0822225Z [command]/usr/bin/git version
+2026-12-02T19:21:32.0822985Z git version 2.56.1
+2026-12-02T19:21:32.0825530Z ##[endgroup]
+2026-12-02T19:21:32.0832765Z Temporarily overriding HOME='/home/runner/work/_temp/29374dbd-c9fe-4068-b11b-aea92b84450e' before making global git config changes
+2026-12-02T19:21:32.0834259Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-02T19:21:32.0835912Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/ia462-lab4-supply-chain/ia462-lab4-supply-chain
+2026-12-02T19:21:32.0908740Z Deleting the contents of '/home/runner/work/ia462-lab4-supply-chain/ia462-lab4-supply-chain'
+2026-12-02T19:21:32.0911136Z ##[group]Initializing the repository
+2026-12-02T19:21:32.0912888Z [command]/usr/bin/git init /home/runner/work/ia462-lab4-supply-chain/ia462-lab4-supply-chain
+2026-12-02T19:21:32.1034513Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-02T19:21:32.1035729Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-02T19:21:32.1036566Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-02T19:21:32.1037253Z hint: call:
+2026-12-02T19:21:32.1037679Z hint:
+2026-12-02T19:21:32.1038242Z hint: 	git config --global init.defaultBranch <name>
+2026-12-02T19:21:32.1038825Z hint:
+2026-12-02T19:21:32.1039355Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-02T19:21:32.1040184Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-02T19:21:32.1040848Z hint:
+2026-12-02T19:21:32.1041290Z hint: 	git branch -m <name>
+2026-12-02T19:21:32.1041781Z hint:
+2026-12-02T19:21:32.1042362Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-02T19:21:32.1088343Z Initialized empty Git repository in /home/runner/work/ia462-lab4-supply-chain/ia462-lab4-supply-chain/.git/
+2026-12-02T19:21:32.1097121Z [command]/usr/bin/git remote add origin https://github.com/kacuna33/ia462-lab4-supply-chain
+2026-12-02T19:21:32.1156554Z ##[endgroup]
+2026-12-02T19:21:32.1157499Z ##[group]Disabling automatic garbage collection
+2026-12-02T19:21:32.1159395Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-02T19:21:32.1199953Z ##[endgroup]
+2026-12-02T19:21:32.1201073Z ##[group]Setting up auth
+2026-12-02T19:21:32.1204637Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-02T19:21:32.1231800Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-02T19:21:32.1737458Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-02T19:21:32.1762876Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-02T19:21:32.1990117Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-02T19:21:32.2029092Z ##[endgroup]
+2026-12-02T19:21:32.2030543Z ##[group]Fetching the repository
+2026-12-02T19:21:32.2057495Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +49d3f992fd3d07f841a6f4ba67047cc3b1945e84:refs/remotes/origin/main
+2026-12-02T19:21:32.7655272Z From https://github.com/kacuna33/ia462-lab4-supply-chain
+2026-12-02T19:21:32.7656533Z  * [new ref]         49d3f992fd3d07f841a6f4ba67047cc3b1945e84 -> origin/main
+2026-12-02T19:21:32.7659917Z ##[endgroup]
+2026-12-02T19:21:32.7660568Z ##[group]Determining the checkout info
+2026-12-02T19:21:32.7663202Z ##[endgroup]
+2026-12-02T19:21:32.7663931Z ##[group]Checking out the ref
+2026-12-02T19:21:32.7668885Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-12-02T19:21:32.7739021Z Switched to a new branch 'main'
+2026-12-02T19:21:32.7744758Z branch 'main' set up to track 'origin/main'.
+2026-12-02T19:21:32.7754701Z ##[endgroup]
+2026-12-02T19:21:32.7798537Z [command]/usr/bin/git log -1 --format='%H'
+2026-12-02T19:21:32.7821368Z '49d3f992fd3d07f841a6f4ba67047cc3b1945e84'
+2026-12-02T19:21:32.8107087Z ##[group]Run actions/setup-python@0a5c61591373683505ea898e09a3ea4f39ef2b9c
+2026-12-02T19:21:32.8107621Z with:
+2026-12-02T19:21:32.8107908Z   python-version: 3.11
+2026-12-02T19:21:32.8108273Z   check-latest: false
+2026-12-02T19:21:32.8110947Z   token: ***
+2026-12-02T19:21:32.8111355Z   update-environment: true
+2026-12-02T19:21:32.8111695Z   allow-prereleases: false
+2026-12-02T19:21:32.8112010Z ##[endgroup]
+2026-12-02T19:21:32.9471960Z ##[group]Installed versions
+2026-12-02T19:21:32.9621921Z (node:2355) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-02T19:21:32.9623052Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-02T19:21:32.9623696Z Successfully set up CPython (3.11.18)
+2026-12-02T19:21:32.9624419Z ##[endgroup]
+2026-12-02T19:21:32.9772062Z ##[group]Run pip install pip-audit
+2026-12-02T19:21:32.9772650Z [36;1mpip install pip-audit[0m
+2026-12-02T19:21:32.9870953Z shell: /usr/bin/bash -e {0}
+2026-12-02T19:21:32.9871499Z env:
+2026-12-02T19:21:32.9871883Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-02T19:21:32.9872435Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+2026-12-02T19:21:32.9873014Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-02T19:21:32.9873482Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-02T19:21:32.9873948Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-02T19:21:32.9874467Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+2026-12-02T19:21:32.9874888Z ##[endgroup]
+2026-12-02T19:21:36.7885448Z Collecting pip-audit
+2026-12-02T19:21:36.8268219Z   Downloading pip_audit-2.10.1-py3-none-any.whl.metadata (28 kB)
+2026-12-02T19:21:36.8576461Z Collecting CacheControl>=0.13.0 (from CacheControl[filecache]>=0.13.0->pip-audit)
+2026-12-02T19:21:36.8656365Z   Downloading cachecontrol-0.15.0-py3-none-any.whl.metadata (2.5 kB)
+2026-12-02T19:21:36.9210512Z Collecting cyclonedx-python-lib<12,>=5 (from pip-audit)
+2026-12-02T19:21:36.9286043Z   Downloading cyclonedx_python_lib-11.14.0-py3-none-any.whl.metadata (6.9 kB)
+2026-12-02T19:21:36.9570815Z Collecting packaging>=23.0.0 (from pip-audit)
+2026-12-02T19:21:36.9651203Z   Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+2026-12-02T19:21:36.9889406Z Collecting pip-api>=0.0.28 (from pip-audit)
+2026-12-02T19:21:36.9967916Z   Downloading pip_api-0.0.35-py3-none-any.whl.metadata (17 kB)
+2026-12-02T19:21:37.0390724Z Collecting pip-requirements-parser>=32.0.0 (from pip-audit)
+2026-12-02T19:21:37.0464448Z   Downloading pip_requirements_parser-32.0.1-py3-none-any.whl.metadata (9.3 kB)
+2026-12-02T19:21:37.0932462Z Collecting requests>=2.31.0 (from pip-audit)
+2026-12-02T19:21:37.1024452Z   Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+2026-12-02T19:21:37.1483313Z Collecting rich>=12.4 (from pip-audit)
+2026-12-02T19:21:37.1566954Z   Downloading rich-15.0.0-py3-none-any.whl.metadata (18 kB)
+2026-12-02T19:21:37.1940214Z Collecting tomli>=2.2.1 (from pip-audit)
+2026-12-02T19:21:37.2015826Z   Downloading tomli-2.5.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (10 kB)
+2026-12-02T19:21:37.2284449Z Collecting tomli-w>=1.2.0 (from pip-audit)
+2026-12-02T19:21:37.2356153Z   Downloading tomli_w-1.2.0-py3-none-any.whl.metadata (5.7 kB)
+2026-12-02T19:21:37.2727341Z Collecting platformdirs>=4.2.0 (from pip-audit)
+2026-12-02T19:21:37.2805988Z   Downloading platformdirs-4.14.9-py3-none-any.whl.metadata (5.7 kB)
+2026-12-02T19:21:37.3196963Z Collecting license-expression<31,>=30 (from cyclonedx-python-lib<12,>=5->pip-audit)
+2026-12-02T19:21:37.3278138Z   Downloading license_expression-30.4.4-py3-none-any.whl.metadata (11 kB)
+2026-12-02T19:21:37.3826827Z Collecting packageurl-python<2,>=0.11 (from cyclonedx-python-lib<12,>=5->pip-audit)
+2026-12-02T19:21:37.3911668Z   Downloading packageurl_python-0.17.6-py3-none-any.whl.metadata (5.1 kB)
+2026-12-02T19:21:37.4156145Z Collecting py-serializable<3,>=2.1.0 (from cyclonedx-python-lib<12,>=5->pip-audit)
+2026-12-02T19:21:37.4231781Z   Downloading py_serializable-2.2.0-py3-none-any.whl.metadata (4.5 kB)
+2026-12-02T19:21:37.4454115Z Collecting sortedcontainers<3,>=2.4.0 (from cyclonedx-python-lib<12,>=5->pip-audit)
+2026-12-02T19:21:37.4536508Z   Downloading sortedcontainers-2.4.0-py2.py3-none-any.whl.metadata (10 kB)
+2026-12-02T19:21:37.4990188Z Collecting typing_extensions<5,>=4.6 (from cyclonedx-python-lib<12,>=5->pip-audit)
+2026-12-02T19:21:37.5080265Z   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+2026-12-02T19:21:37.5308505Z Collecting boolean.py>=4.0 (from license-expression<31,>=30->cyclonedx-python-lib<12,>=5->pip-audit)
+2026-12-02T19:21:37.5380829Z   Downloading boolean_py-5.0-py3-none-any.whl.metadata (2.3 kB)
+2026-12-02T19:21:37.5622150Z Collecting defusedxml<0.8.0,>=0.7.1 (from py-serializable<3,>=2.1.0->cyclonedx-python-lib<12,>=5->pip-audit)
+2026-12-02T19:21:37.5701344Z   Downloading defusedxml-0.7.1-py2.py3-none-any.whl.metadata (32 kB)
+2026-12-02T19:21:37.6591194Z Collecting msgpack<2.0.0,>=0.5.2 (from CacheControl>=0.13.0->CacheControl[filecache]>=0.13.0->pip-audit)
+2026-12-02T19:21:37.6667029Z   Downloading msgpack-1.2.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (8.3 kB)
+2026-12-02T19:21:37.6995792Z Collecting filelock>=3.8.0 (from CacheControl[filecache]>=0.13.0->pip-audit)
+2026-12-02T19:21:37.7070168Z   Downloading filelock-4.3.2-py3-none-any.whl.metadata (2.3 kB)
+2026-12-02T19:21:37.7113437Z Requirement already satisfied: pip in /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages (from pip-api>=0.0.28->pip-audit) (26.3)
+2026-12-02T19:21:37.7399912Z Collecting pyparsing (from pip-requirements-parser>=32.0.0->pip-audit)
+2026-12-02T19:21:37.7473810Z   Downloading pyparsing-3.3.3-py3-none-any.whl.metadata (5.9 kB)
+2026-12-02T19:21:37.8617379Z Collecting charset_normalizer<4,>=2 (from requests>=2.31.0->pip-audit)
+2026-12-02T19:21:37.8697872Z   Downloading charset_normalizer-3.5.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (43 kB)
+2026-12-02T19:21:37.8959398Z Collecting idna<4,>=2.5 (from requests>=2.31.0->pip-audit)
+2026-12-02T19:21:37.9038146Z   Downloading idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+2026-12-02T19:21:37.9401297Z Collecting urllib3<3,>=1.26 (from requests>=2.31.0->pip-audit)
+2026-12-02T19:21:37.9475132Z   Downloading urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+2026-12-02T19:21:37.9737982Z Collecting certifi>=2023.5.7 (from requests>=2.31.0->pip-audit)
+2026-12-02T19:21:37.9815341Z   Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+2026-12-02T19:21:38.0065315Z Collecting markdown-it-py>=2.2.0 (from rich>=12.4->pip-audit)
+2026-12-02T19:21:38.0157425Z   Downloading markdown_it_py-4.3.0-py3-none-any.whl.metadata (7.9 kB)
+2026-12-02T19:21:38.0521068Z Collecting pygments<3.0.0,>=2.13.0 (from rich>=12.4->pip-audit)
+2026-12-02T19:21:38.0596748Z   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+2026-12-02T19:21:38.0812770Z Collecting mdurl~=0.1 (from markdown-it-py>=2.2.0->rich>=12.4->pip-audit)
+2026-12-02T19:21:38.0885548Z   Downloading mdurl-0.1.2-py3-none-any.whl.metadata (1.6 kB)
+2026-12-02T19:21:38.1082742Z Downloading pip_audit-2.10.1-py3-none-any.whl (62 kB)
+2026-12-02T19:21:38.1187946Z Downloading cyclonedx_python_lib-11.14.0-py3-none-any.whl (539 kB)
+2026-12-02T19:21:38.1445084Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 540.0/540.0 kB 31.0 MB/s  0:00:00
+2026-12-02T19:21:38.1520844Z Downloading license_expression-30.4.4-py3-none-any.whl (120 kB)
+2026-12-02T19:21:38.1623530Z Downloading packageurl_python-0.17.6-py3-none-any.whl (36 kB)
+2026-12-02T19:21:38.1722599Z Downloading py_serializable-2.2.0-py3-none-any.whl (23 kB)
+2026-12-02T19:21:38.1822485Z Downloading defusedxml-0.7.1-py2.py3-none-any.whl (25 kB)
+2026-12-02T19:21:38.1921011Z Downloading sortedcontainers-2.4.0-py2.py3-none-any.whl (29 kB)
+2026-12-02T19:21:38.2017244Z Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+2026-12-02T19:21:38.2121249Z Downloading boolean_py-5.0-py3-none-any.whl (26 kB)
+2026-12-02T19:21:38.2353465Z Downloading cachecontrol-0.15.0-py3-none-any.whl (22 kB)
+2026-12-02T19:21:38.2450755Z Downloading msgpack-1.2.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (480 kB)
+2026-12-02T19:21:38.2562059Z Downloading filelock-4.3.2-py3-none-any.whl (244 kB)
+2026-12-02T19:21:38.2664040Z Downloading packaging-26.4-py3-none-any.whl (140 kB)
+2026-12-02T19:21:38.2765483Z Downloading pip_api-0.0.35-py3-none-any.whl (123 kB)
+2026-12-02T19:21:38.2862840Z Downloading pip_requirements_parser-32.0.1-py3-none-any.whl (35 kB)
+2026-12-02T19:21:38.2957094Z Downloading platformdirs-4.14.9-py3-none-any.whl (94 kB)
+2026-12-02T19:21:38.3054585Z Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+2026-12-02T19:21:38.3155425Z Downloading charset_normalizer-3.5.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (263 kB)
+2026-12-02T19:21:38.3256997Z Downloading idna-3.20-py3-none-any.whl (69 kB)
+2026-12-02T19:21:38.3353347Z Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+2026-12-02T19:21:38.3453761Z Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+2026-12-02T19:21:38.3549977Z Downloading rich-15.0.0-py3-none-any.whl (310 kB)
+2026-12-02T19:21:38.3655913Z Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+2026-12-02T19:21:38.3765210Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 119.3 MB/s  0:00:00
+2026-12-02T19:21:38.3838479Z Downloading markdown_it_py-4.3.0-py3-none-any.whl (96 kB)
+2026-12-02T19:21:38.3946903Z Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+2026-12-02T19:21:38.4044460Z Downloading tomli-2.5.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (276 kB)
+2026-12-02T19:21:38.4252269Z Downloading tomli_w-1.2.0-py3-none-any.whl (6.7 kB)
+2026-12-02T19:21:38.4616196Z Downloading pyparsing-3.3.3-py3-none-any.whl (126 kB)
+2026-12-02T19:21:38.9144395Z Installing collected packages: sortedcontainers, boolean.py, urllib3, typing_extensions, tomli-w, tomli, pyparsing, pygments, platformdirs, pip-api, packaging, packageurl-python, msgpack, mdurl, license-expression, idna, filelock, defusedxml, charset_normalizer, certifi, requests, py-serializable, pip-requirements-parser, markdown-it-py, rich, cyclonedx-python-lib, CacheControl, pip-audit
+2026-12-02T19:21:40.8436031Z 
+2026-12-02T19:21:40.8454136Z Successfully installed CacheControl-0.15.0 boolean.py-5.0 certifi-2026.11.20 charset_normalizer-3.5.3 cyclonedx-python-lib-11.14.0 defusedxml-0.7.1 filelock-4.3.2 idna-3.20 license-expression-30.4.4 markdown-it-py-4.3.0 mdurl-0.1.2 msgpack-1.2.4 packageurl-python-0.17.6 packaging-26.4 pip-api-0.0.35 pip-audit-2.10.1 pip-requirements-parser-32.0.1 platformdirs-4.14.9 py-serializable-2.2.0 pygments-2.21.0 pyparsing-3.3.3 requests-2.34.2 rich-15.0.0 sortedcontainers-2.4.0 tomli-2.5.0 tomli-w-1.2.0 typing_extensions-4.16.0 urllib3-2.8.0
+2026-12-02T19:21:40.9371422Z ##[group]Run pip-audit -r requirements.txt --strict --output audit-results.txt
+2026-12-02T19:21:40.9372125Z [36;1mpip-audit -r requirements.txt --strict --output audit-results.txt[0m
+2026-12-02T19:21:40.9394386Z shell: /usr/bin/bash -e {0}
+2026-12-02T19:21:40.9394834Z env:
+2026-12-02T19:21:40.9395204Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-02T19:21:40.9395875Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+2026-12-02T19:21:40.9396444Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-02T19:21:40.9396901Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-02T19:21:40.9397361Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-02T19:21:40.9397839Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+2026-12-02T19:21:40.9398265Z ##[endgroup]
+2026-12-02T19:21:48.4797298Z No known vulnerabilities found
+2026-12-02T19:21:48.5408671Z ##[group]Run actions/upload-artifact@65462800fd760344b1a7b4382951275a0abb4808
+2026-12-02T19:21:48.5409223Z with:
+2026-12-02T19:21:48.5409539Z   name: pip-audit-results
+2026-12-02T19:21:48.5409891Z   path: audit-results.txt
+2026-12-02T19:21:48.5410314Z   if-no-files-found: warn
+2026-12-02T19:21:48.5410630Z   compression-level: 6
+2026-12-02T19:21:48.5411125Z   overwrite: false
+2026-12-02T19:21:48.5411428Z env:
+2026-12-02T19:21:48.5411787Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-02T19:21:48.5412362Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+2026-12-02T19:21:48.5412888Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-02T19:21:48.5413421Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-02T19:21:48.5413939Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+2026-12-02T19:21:48.5414423Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+2026-12-02T19:21:48.5414992Z ##[endgroup]
+2026-12-02T19:21:48.7062535Z (node:2483) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-02T19:21:48.7064017Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-02T19:21:48.7102634Z ##[warning]No files were found with the provided path: audit-results.txt. No artifacts will be uploaded.
+2026-12-02T19:21:48.7485403Z Post job cleanup.
+2026-12-02T19:21:48.8828349Z (node:2495) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-02T19:21:48.8829757Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-02T19:21:48.9032082Z Post job cleanup.
+2026-12-02T19:21:48.9748754Z (node:2503) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-02T19:21:48.9750070Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-02T19:21:48.9775976Z [command]/usr/bin/git version
+2026-12-02T19:21:48.9811026Z git version 2.56.1
+2026-12-02T19:21:48.9842914Z Temporarily overriding HOME='/home/runner/work/_temp/6e545c44-1dfd-46b4-b102-95272831e901' before making global git config changes
+2026-12-02T19:21:48.9844148Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-02T19:21:48.9848249Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/ia462-lab4-supply-chain/ia462-lab4-supply-chain
+2026-12-02T19:21:48.9884896Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-02T19:21:48.9913534Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-02T19:21:49.0160858Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-02T19:21:49.0181249Z http.https://github.com/.extraheader
+2026-12-02T19:21:49.0190124Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-02T19:21:49.0223503Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-02T19:21:49.0605329Z Cleaning up orphan processes
+2026-12-02T19:21:49.0930294Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608, actions/setup-python@0a5c61591373683505ea898e09a3ea4f39ef2b9c, actions/upload-artifact@65462800fd760344b1a7b4382951275a0abb4808. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
